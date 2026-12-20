@@ -1,0 +1,21 @@
+# Entrega original, dados pessoais e material da disciplina
+/originais_locais/
+/26-LP-L2.pdf
+/*-L2-*.ipynb
+
+# Python e Jupyter
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Ambiente e editor
+.env
+.env.*
+!.env.example
+.vscode/
+.idea/
+*.log
+.DS_Store
+Thumbs.db
